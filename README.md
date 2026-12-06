@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="" width="100%">
+<img src="OptimetaBanner.png" width="100%">
 
 # OPTIMETA
 
